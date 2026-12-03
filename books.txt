@@ -1,0 +1,13 @@
+# BookID|Title|Author|IssuedToMemberID|ReservedByMemberID
+1001|Clean Code|Robert C. Martin|0|0
+1002|The Pragmatic Programmer|Andrew Hunt and David Thomas|0|0
+1003|Introduction to Algorithms|Thomas H. Cormen|101|0
+1004|Computer Networking: A Top-Down Approach|James Kurose and Keith Ross|0|102
+1005|Database System Concepts|Abraham Silberschatz|0|0
+1006|Artificial Intelligence: A Modern Approach|Stuart Russell and Peter Norvig|0|0
+1007|Design Patterns|Erich Gamma and others|0|0
+1008|Operating System Concepts|Abraham Silberschatz, Peter Galvin and Greg Gagne|103|0
+1009|The C Programming Language|Brian W. Kernighan and Dennis M. Ritchie|0|0
+1010|Effective Java|Joshua Bloch|0|0
+1011|Deep Learning|Ian Goodfellow, Yoshua Bengio and Aaron Courville|0|0
+1012|The Linux Programming Interface|Michael Kerrisk|0|0
